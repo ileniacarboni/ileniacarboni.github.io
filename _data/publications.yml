@@ -1,0 +1,17 @@
+# ── Conference Papers ────────────────────────────────────────────────────────
+conferences:
+  - title: "Tiny-DroNeRF: Tiny Neural Radiance Fields aboard Federated Learning-enabled Nano-drones"
+    authors: "I. Carboni, E. Cereda, L. Lamberti, D. Malpetti, F. Conti, D. Palossi"
+    venue: "IEEE International Conference on Robotics and Automation (ICRA)"
+    year: 2026
+    note: "I. Carboni, E. Cereda, and L. Lamberti contributed equally"
+    arxiv: "http://arxiv.org/abs/2603.01850"
+    pdf: "http://arxiv.org/pdf/2603.01850"
+    video: "https://youtu.be/-frFPUBGa0c"
+    code: ""
+
+# ── Journal Articles ─────────────────────────────────────────────────────────
+journals: []
+
+# ── Preprints / Under Review ─────────────────────────────────────────────────
+preprints: []

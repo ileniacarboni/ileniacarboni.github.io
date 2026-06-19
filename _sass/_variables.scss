@@ -1,0 +1,30 @@
+// ── Colors ────────────────────────────────────────────────────────────────────
+$navy:        #3a5272;
+$navy-hover:  #4a627f;
+$accent-bg:   #eef2f7;
+$white:       #ffffff;
+$off-white:   #f8fafc;
+$border:      #e2e8f0;
+$text:        #374151;
+$text-muted:  #7a8fa6;
+$link:        #4a78b0;
+$link-hover:  #3a628f;
+
+// ── Typography ────────────────────────────────────────────────────────────────
+$font-sans:   'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+$font-mono:   'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+
+// ── Layout ────────────────────────────────────────────────────────────────────
+$sidebar-w:   260px;
+$site-max:    1120px;
+$sidebar-gap: 52px;
+$nav-h:       62px;
+$pad:         24px;
+
+// ── Breakpoints ───────────────────────────────────────────────────────────────
+$bp-sm:  680px;
+$bp-md:  900px;
+
+// ── Misc ──────────────────────────────────────────────────────────────────────
+$radius: 6px;
+$t:      0.18s ease;

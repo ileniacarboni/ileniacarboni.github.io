@@ -1,0 +1,261 @@
+// ── Section headings (CV / Publications) ─────────────────────────────────────
+.section-label {
+  font-family: $font-sans;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: $navy;
+  border-bottom: 1.5px solid $navy;
+  padding-bottom: 5px;
+  margin-top: 2.2rem;
+  margin-bottom: 1.1rem;
+}
+
+// ── News ──────────────────────────────────────────────────────────────────────
+.news-section {
+  p {
+    font-size: 0.9rem;
+    padding: 9px 0;
+    border-bottom: 1px solid $off-white;
+    line-height: 1.6;
+    margin-bottom: 0;
+
+    &:last-child { border-bottom: none; }
+
+    // The bolded [Mon YYYY] date tag
+    strong:first-child {
+      font-family: $font-mono;
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: $navy;
+      margin-right: 6px;
+    }
+  }
+}
+
+// ── Publications ──────────────────────────────────────────────────────────────
+.pub-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pub-entry {
+  padding: 18px 0;
+  border-bottom: 1px solid $border;
+
+  &:last-child { border-bottom: none; }
+
+  .pub-authors {
+    font-size: 0.83rem;
+    color: $text-muted;
+    margin-bottom: 5px;
+  }
+
+  .pub-title {
+    font-family: $font-sans;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: $navy;
+    line-height: 1.4;
+    margin-bottom: 5px;
+
+    a { color: $navy; &:hover { color: $link; text-decoration: none; } }
+  }
+
+  .pub-venue {
+    font-size: 0.84rem;
+    color: $text;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+
+  .pub-links {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+}
+
+// ── Scholar notice ────────────────────────────────────────────────────────────
+.scholar-notice {
+  font-size: 0.88rem;
+  color: $text-muted;
+  margin-bottom: 1.8rem;
+  a { color: $text-muted; text-decoration: underline; &:hover { color: $navy; } }
+}
+
+// ── CV ────────────────────────────────────────────────────────────────────────
+.cv-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+
+  h1 { margin: 0; }
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 18px;
+  background: $navy;
+  color: $white;
+  border-radius: $radius;
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background $t;
+  white-space: nowrap;
+  flex-shrink: 0;
+
+  i { font-size: 0.88rem; }
+
+  &:hover {
+    background: $navy-hover;
+    color: $white;
+    text-decoration: none;
+  }
+}
+
+// ── CV Timeline ───────────────────────────────────────────────────────────────
+.cv-tl-section {
+  margin-bottom: 2.4rem;
+}
+
+.cv-tl-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+
+  // vertical connecting line centred in the gap
+  &::before {
+    content: '';
+    position: absolute;
+    left: 119px;
+    top: 9px;
+    bottom: 4px;
+    width: 1.5px;
+    background: $border;
+  }
+
+  @media (max-width: $bp-sm) {
+    &::before { display: none; }
+  }
+}
+
+.cv-tl-item {
+  display: grid;
+  grid-template-columns: 108px 1fr;
+  gap: 0 24px;
+  margin-bottom: 1.5rem;
+  position: relative;
+
+  // dot centred on the line
+  &::before {
+    content: '';
+    position: absolute;
+    left: 115px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: $white;
+    border: 2px solid $navy;
+  }
+
+  &:last-child { margin-bottom: 0; }
+
+  @media (max-width: $bp-sm) {
+    grid-template-columns: 1fr;
+    gap: 2px;
+    &::before { display: none; }
+  }
+}
+
+.cv-tl-date {
+  font-family: $font-mono;
+  font-size: 0.72rem;
+  color: $text-muted;
+  text-align: right;
+  padding-top: 3px;
+  line-height: 1.5;
+
+  @media (max-width: $bp-sm) {
+    text-align: left;
+    color: $navy;
+    font-size: 0.76rem;
+    font-weight: 600;
+  }
+}
+
+.cv-tl-content {
+  padding-left: 10px;
+
+  @media (max-width: $bp-sm) { padding-left: 0; }
+}
+
+.cv-tl-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: $text;
+  line-height: 1.35;
+  margin-bottom: 2px;
+}
+
+.cv-tl-place {
+  font-size: 0.875rem;
+  color: $text-muted;
+  margin-bottom: 1px;
+}
+
+.cv-tl-detail {
+  font-size: 0.83rem;
+  color: $text-muted;
+  font-style: italic;
+  margin-top: 3px;
+  line-height: 1.5;
+}
+
+.cv-tl-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: $navy;
+  background: $accent-bg;
+  border: 1px solid rgba($navy, 0.12);
+  border-radius: $radius;
+  padding: 3px 10px;
+  margin-top: 8px;
+}
+
+.cv-tl-prose {
+  font-size: 0.9rem;
+  color: $text;
+  line-height: 1.7;
+}
+
+.cv-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 24px;
+
+  @media (max-width: $bp-sm) { grid-template-columns: 1fr; }
+
+  .skill-label {
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: $navy;
+    margin-bottom: 4px;
+  }
+
+  .skill-items {
+    font-size: 0.83rem;
+    color: $text-muted;
+  }
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    {%- if page.title and page.title != "Home" -%}
+      {{ page.title }} &mdash; {{ site.title }}
+    {%- else -%}
+      {{ site.title }}
+    {%- endif -%}
+  </title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {% seo %}
+</head>
+<body>
+
+  <!-- ── Nav ────────────────────────────────────────────── -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
+      <ul class="nav-links">
+        {% for item in site.data.navigation.main %}
+        <li>
+          <a href="{{ item.url | relative_url }}"
+             {% if page.url == item.url %}class="active"{% endif %}>
+            {{ item.title }}
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── Content ────────────────────────────────────────── -->
+  <div class="page">
+    <div class="wrapper">
+
+      {% if page.author_profile %}
+      <!-- two-column: sidebar + main -->
+      <div class="page--with-sidebar">
+
+        <aside class="author-profile">
+          <img
+            src="{{ site.author.avatar | relative_url }}"
+            alt="Photo of {{ site.author.name }}"
+            class="author-avatar"
+            onerror="this.style.display='none'">
+          <div class="author-info">
+            <p class="author-name">{{ site.author.name }}</p>
+            {% if site.author.pronouns %}<p class="author-meta">{{ site.author.pronouns }}</p>{% endif %}
+            {% if site.author.bio      %}<p class="author-meta">{{ site.author.bio }}</p>{% endif %}
+            {% if site.author.employer %}<p class="author-meta">{{ site.author.employer }}</p>{% endif %}
+            {% if site.author.location %}
+            <p class="author-location"><i class="fas fa-map-marker-alt"></i> {{ site.author.location }}</p>
+            {% endif %}
+            <ul class="author-links">
+              {% if site.author.email %}
+              <li><a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope"></i> {{ site.author.email }}</a></li>
+              {% endif %}
+              {% if site.author.github %}
+              <li><a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></li>
+              {% endif %}
+              {% if site.author.googlescholar %}
+              <li><a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Google Scholar</a></li>
+              {% endif %}
+              {% if site.author.linkedin %}
+              <li><a href="https://linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+              {% endif %}
+              {% if site.author.cv_pdf and site.author.cv_pdf != "" %}
+              <li><a href="{{ site.author.cv_pdf | relative_url }}"><i class="fas fa-file-pdf"></i> Download CV</a></li>
+              {% endif %}
+            </ul>
+          </div>
+        </aside>
+
+        <article class="page-content">{{ content }}</article>
+
+      </div>
+
+      {% else %}
+      <!-- single-column -->
+      <article class="page-content">
+        {% if page.title and page.hide_title != true %}<h1>{{ page.title }}</h1>{% endif %}
+        {{ content }}
+      </article>
+      {% endif %}
+
+    </div>
+  </div>
+
+  <!-- ── Footer ─────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="wrapper">
+      <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }} &mdash; Built with <a href="https://jekyllrb.com" target="_blank" rel="noopener">Jekyll</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
