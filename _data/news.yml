@@ -1,0 +1,4 @@
+# News items shown on the homepage, most recent first.
+# Only the 10 most recent are displayed; older entries stay here for the record.
+- date: "2026-01-31"
+  html: '🎉 First paper accepted at <strong>ICRA 2026</strong> &mdash; <em>Tiny-DroNeRF: Tiny Neural Radiance Fields Aboard Federated Learning-enabled Nano-drones</em>. <a href="http://arxiv.org/abs/2603.01850">[arXiv]</a> &middot; <a href="https://youtu.be/-frFPUBGa0c">[video]</a>'

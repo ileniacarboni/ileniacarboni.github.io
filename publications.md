@@ -2,7 +2,10 @@
 layout: default
 title: Publications
 permalink: /publications/
+author_profile: true
 ---
+
+# Publications
 
 {% if site.author.googlescholar %}
 <p class="scholar-notice">You can also find my articles on my <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar profile</a>.</p>

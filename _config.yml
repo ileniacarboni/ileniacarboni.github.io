@@ -7,7 +7,7 @@ author:
   name:         "Ilenia Carboni"
   pronouns:     "she/her"
   bio:          "PhD Student"
-  employer:     "IDSIA USI-SUPSI"
+  employer:     "IDSIA, SUPSI"
   location:     "Lugano, Switzerland"
   avatar:       "/assets/img/profile.jpg"
   email:        "ileniacarboni2000@gmail.com"
@@ -15,7 +15,7 @@ author:
   googlescholar: "https://scholar.google.com/citations?hl=it&user=sab3-4IAAAAJ"
   linkedin:     "ilenia-carboni-6911a6253"
   orcid:        ""
-  cv_pdf:       ""   # set to e.g. /assets/cv.pdf once you upload it
+  cv_pdf:       false   # set to e.g. /assets/cv.pdf once the CV is ready to publish
 
 sass:
   silence_deprecations:

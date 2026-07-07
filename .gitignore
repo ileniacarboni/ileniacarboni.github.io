@@ -7,3 +7,4 @@ vendor/
 Gemfile.lock
 .ruby-version
 assets/.DS_Store
+assets/pdf/.DS_Store

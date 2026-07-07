@@ -2,7 +2,7 @@
 layout: default
 title: CV
 permalink: /cv/
-hide_title: true
+author_profile: true
 ---
 
 <div class="cv-page-header">
@@ -55,7 +55,7 @@ hide_title: true
       <div class="cv-tl-date">Jan 2026 –<br>present</div>
       <div class="cv-tl-content">
         <div class="cv-tl-title">PhD Student in AI-based Neuromorphic Robotics</div>
-        <div class="cv-tl-place">Nanorobotics Research Group, IDSIA USI-SUPSI, Lugano</div>
+        <div class="cv-tl-place">Nanorobotics Research Group, IDSIA, SUPSI, Lugano</div>
       </div>
     </li>
 
